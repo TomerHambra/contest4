@@ -1,3 +1,10 @@
-C:/Users/omega/CLionProjects/contest4/cmake-build-debug/CMakeFiles/contest4.dir
+C:/Users/omega/CLionProjects/contest4/cmake-build-debug/CMakeFiles/contest4_A.dir
+C:/Users/omega/CLionProjects/contest4/cmake-build-debug/CMakeFiles/contest4_B.dir
+C:/Users/omega/CLionProjects/contest4/cmake-build-debug/CMakeFiles/contest4_C.dir
+C:/Users/omega/CLionProjects/contest4/cmake-build-debug/CMakeFiles/contest4_D1.dir
+C:/Users/omega/CLionProjects/contest4/cmake-build-debug/CMakeFiles/contest4_D2.dir
+C:/Users/omega/CLionProjects/contest4/cmake-build-debug/CMakeFiles/contest4_E.dir
+C:/Users/omega/CLionProjects/contest4/cmake-build-debug/CMakeFiles/contest4_F1.dir
+C:/Users/omega/CLionProjects/contest4/cmake-build-debug/CMakeFiles/contest4_F2.dir
 C:/Users/omega/CLionProjects/contest4/cmake-build-debug/CMakeFiles/edit_cache.dir
 C:/Users/omega/CLionProjects/contest4/cmake-build-debug/CMakeFiles/rebuild_cache.dir
