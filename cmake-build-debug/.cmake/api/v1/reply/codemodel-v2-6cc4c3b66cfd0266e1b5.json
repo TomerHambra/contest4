@@ -1,0 +1,123 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.26"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "contest4",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "contest4_A::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-contest4_A-Debug-3ed0fc7677c5a8eb8f77.json",
+					"name" : "contest4_A",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "contest4_B::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-contest4_B-Debug-e40b738e65671fcfd18c.json",
+					"name" : "contest4_B",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "contest4_C::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-contest4_C-Debug-28adc456633710ff1ad2.json",
+					"name" : "contest4_C",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "contest4_D1::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-contest4_D1-Debug-d261ee77a7564258627a.json",
+					"name" : "contest4_D1",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "contest4_D2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-contest4_D2-Debug-4cf6668271d4e7aa822e.json",
+					"name" : "contest4_D2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "contest4_E::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-contest4_E-Debug-a501afbd1f36ebb9198f.json",
+					"name" : "contest4_E",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "contest4_F1::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-contest4_F1-Debug-ae132ce90362c6953115.json",
+					"name" : "contest4_F1",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "contest4_F2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-contest4_F2-Debug-8d1ca5bdcc755672dd0d.json",
+					"name" : "contest4_F2",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/omega/CLionProjects/contest4/cmake-build-debug",
+		"source" : "C:/Users/omega/CLionProjects/contest4"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 5
+	}
+}
